@@ -1,0 +1,21 @@
+Missing or invalid values before imputation
++-----------+-------+-------------+-------------+-------+---+------------------------+---+--------------+
+|Pregnancies|Glucose|BloodPressure|SkinThickness|Insulin|BMI|DiabetesPedigreeFunction|Age|InvalidOutcome|
++-----------+-------+-------------+-------------+-------+---+------------------------+---+--------------+
+|0          |5      |35           |227          |374    |11 |0                       |0  |0             |
++-----------+-------+-------------+-------------+-------+---+------------------------+---+--------------+
+Training records: 645, test records: 123
+Test scores (precision, recall and F1 for Outcome = 1)
+Model                  Accuracy Precision    Recall        F1
+Logistic Regression      0.7967    0.7813    0.5814    0.6667
+Decision Tree            0.8049    0.6939    0.7907    0.7391
+Random Forest            0.7561    0.7097    0.5116    0.5946
+Best model by F1: Decision Tree
+Predictions for synthetic patient records (0 or 1)
++----------+----------+
+|patient_id|prediction|
++----------+----------+
+|P1        |0         |
+|P2        |1         |
+|P3        |1         |
++----------+----------+
